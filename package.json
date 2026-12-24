@@ -79,6 +79,6 @@
     "@shgysk8zer0/eslint-config": "^1.0.3",
     "@shgysk8zer0/polyfills": "^0.8.6",
     "eslint": "^10.0.0",
-    "rollup": "^4.29.1"
+    "rollup": "^5.1.0"
   }
 }
